@@ -1,0 +1,1 @@
+#if else blokları aynı mantıkla ilerliyor sadece else if değil elif olarak yazılıyor bir de ; değil :
